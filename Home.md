@@ -1,3 +1,38 @@
+#SDK更新说明
+
+### 2017-2-28 polyv-android-live-sdk-2.0-demo v2.0.2
+### 新增接口
+* `PolyvChatManager` 增加 `login(String userId, String roomId, String nickName, String imageUrl)`多态接口，设置用户的头像地址。
+
+### 功能完善&bug修复
+* 更新UI资源。
+* 添加竖屏且表情布局可见时，按返回键会先隐藏表情布局。
+* 登录聊天室添加可以自定义用户的头像地址功能。
+* 添加可以接收到连接聊天室失败，用户被踢，用户被禁言，聊天室开启或关闭，系统公告等信息，`PolyvDanmuFragment`中有示例。
+
+### 更新依赖配置
+* `compile 'tv.danmaku.ijk.media:ijkplayer-java:0.5.1'` -> `compile 'tv.danmaku.ijk.media:ijkplayer-java:0.7.7.1'`
+* `compile 'tv.danmaku.ijk.media:ijkplayer-exo:0.5.1'` -> `compile 'tv.danmaku.ijk.media:ijkplayer-exo:0.7.7.1'`
+
+### 增加依赖配置
+* `compile 'com.github.ctiao:DanmakuFlameMaster:0.6.2'`
+
+### 升级jar包
+* polyvLivePlayer2.0.1.jar -> polyvLivePlayer2.0.2.jar
+
+### 删除jar包
+* master-flame-danmaku0.6.2.jar
+
+### 升级so库
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+
+### 升级源码包
+* polyvLivePlayerSources2.0.1.jar -> polyvLivePlayerSources2.0.2.jar
+
+API文档请看[v2.0.2 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.2/api/index.html)
+
 欢迎
 ===
 ##### 欢迎来到Polyv-android-live-sdk-2.0-demo的Wiki。
