@@ -1,4 +1,18 @@
 #SDK更新说明
+### 2017-3-13 polyv-android-live-sdk-2.0-demo v2.0.3
+### 功能完善&bug修复
+* 增加新防盗链的支持。
+* 聊天室现在需要appId和appSecret才能登陆（在`PolyvApplication`里配置）
+* 添加返回登录失败时的信息（参考`PolyvChatFragment`）
+
+### 升级jar包
+* polyvLivePlayer2.0.2.jar -> polyvLivePlayer2.0.3.jar	
+* polyvWidget0.5.1.1.jar -> polyvWidget0.5.1.2.jar
+
+### 升级源码包
+* polyvLivePlayerSources2.0.2.jar -> polyvLivePlayerSources2.0.3.jar
+
+API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.3/api/index.html)
 
 ### 2017-2-28 polyv-android-live-sdk-2.0-demo v2.0.2
 ### 新增接口
@@ -32,6 +46,7 @@
 * polyvLivePlayerSources2.0.1.jar -> polyvLivePlayerSources2.0.2.jar
 
 API文档请看[v2.0.2 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.2/api/index.html)
+
 
 欢迎
 ===
