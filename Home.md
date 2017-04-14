@@ -1,4 +1,24 @@
 #SDK更新说明
+### 2017-4-14 polyv-android-live-sdk-2.0-demo v2.0.4
+### 功能完善&bug修复
+* 升级防盗链功能。
+* 直播增加限制观看的逻辑，并增加两个错误类型。可在PolyvPlayerActivity类中查看。
+* 修复聊天室表情图片出现的黑/白/灰色背景问题。
+* 聊天室添加验证userid，channelid，nickname，imageurl，如果为空/imageurl不合法则登录失败并返回失败的信息。
+* 修复弱网环境下聊天室可能会卡住的问题。PolyvChatManager.getInstance() 改为使用new PolyvChatManager()获取实例。
+* 优化PolyvPlayerActivity类中错误提示的内容。
+
+### 升级jar包
+* polyvLivePlayer2.0.3.jar -> polyvLivePlayer2.0.4.jar
+
+### 新增so包
+* libpolyvLiveModule.so
+
+### 升级源码包
+* polyvLivePlayerSources2.0.3.jar -> polyvLivePlayerSources2.0.4.jar
+
+API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.4/api/index.html)
+
 ### 2017-3-13 polyv-android-live-sdk-2.0-demo v2.0.3
 ### 功能完善&bug修复
 * 增加新防盗链的支持。
