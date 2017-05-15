@@ -1,4 +1,17 @@
 #SDK更新说明
+### 2017-5-15 polyv-android-live-sdk-2.0-demo v2.0.5
+### 新增功能
+* PPT直播功能
+
+### 升级jar包
+* polyvLivePlayer2.0.4.jar -> polyvLivePlayer2.0.5.jar
+* polyvWidget0.5.1.2.jar -> polyvWidget0.5.1.3.jar
+
+### 升级源码包
+* polyvLivePlayerSources2.0.4.jar -> polyvLivePlayerSources2.0.5.jar
+
+API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.5/api/index.html)
+
 ### 2017-4-14 polyv-android-live-sdk-2.0-demo v2.0.4
 ### 功能完善&bug修复
 * 升级防盗链功能。
