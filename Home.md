@@ -1,4 +1,29 @@
 #SDK更新说明
+### 2017-5-27 polyv-android-live-sdk-2.0-demo v2.0.5
+### 功能完善&bug修复
+* 修复ppt直播使用预加载功能，ppt和播放器不会在开始播放时交换的问题。
+* 添加播放片头广告时，隐藏ppt和摄像头窗口。
+* 修复Android 4.2版本双击任务栏切换键回来，弹幕层级被覆盖的问题。
+* 修复重连聊天室成功/开始下一次直播，ppt可能无法绘制的问题。
+* 修复手势图标在显示状态，锁屏再回来，手势图标不会隐藏的问题。
+* 修复聊天室中一个可能引发空指针异常的问题。
+* 修复在播放失败重试过程中loading图标没有显示的问题。
+
+### 更新接口
+* `IPolyvLivePPTView`的`void setFirstLive(@NonNull PolyvChatManager chatManager, @NonNull PolyvLiveVideoView videoView)`过时，由`void initParams(@NonNull PolyvChatManager chatManager, @NonNull PolyvLiveVideoView videoView)`和`void setFirstLive()`代替
+
+### 新增接口
+* `IPolyvLivePPTView`添加`void hideView(@VisibilityViewType int visibilityViewType)`和`void showView(@VisibilityViewType int visibilityViewType)`接口
+
+### 升级jar包
+* polyvLivePlayer2.0.5.jar -> polyvLivePlayer2.0.6.jar
+* polyvWidget0.5.1.3.jar -> polyvWidget0.5.1.4.jar
+
+### 升级源码包
+* polyvLivePlayerSources2.0.5.jar -> polyvLivePlayerSources2.0.6.jar
+
+API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.6/api/index.html)
+
 ### 2017-5-15 polyv-android-live-sdk-2.0-demo v2.0.5
 ### 新增功能
 * PPT直播功能
