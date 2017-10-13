@@ -1,5 +1,29 @@
 #SDK更新说明
-### 2017-5-27 polyv-android-live-sdk-2.0-demo v2.0.5
+### 2017-10-13 polyv-android-live-sdk-2.0-demo v2.0.7
+### 功能完善&bug修复
+* 修复获取网络数据为空的问题。
+* 修复播放视频或广告release并发引起的崩溃问题。
+* 修复第二次播放广告时画面不动的问题。
+* 修复播放器Activity初始横屏时，控制栏的切换横竖屏按钮不正确的问题。
+* 添加控制栏显示时每隔一秒根据当前的播放状态去更新开始/暂停按钮。
+
+### 升级jar包
+* polyvLivePlayer2.0.6.jar -> polyvLivePlayer2.0.7.jar
+* polyvWidget0.5.1.4.jar -> polyvWidget0.5.1.6.jar
+* compile 'tv.danmaku.ijk.media:ijkplayer-java:0.7.7.1' -> tv.danmaku.ijk.media:ijkplayer-java:0.8.0
+* compile 'tv.danmaku.ijk.media:ijkplayer-exo:0.7.7.1' -> tv.danmaku.ijk.media:ijkplayer-exo:0.8.0
+
+### 升级so库
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+
+### 升级源码包
+* polyvLivePlayerSources2.0.6.jar -> polyvLivePlayerSources2.0.7.jar
+
+API文档请看[v2.0.7 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.7/api/index.html)
+
+### 2017-5-27 polyv-android-live-sdk-2.0-demo v2.0.6
 ### 功能完善&bug修复
 * 修复ppt直播使用预加载功能，ppt和播放器不会在开始播放时交换的问题。
 * 添加播放片头广告时，隐藏ppt和摄像头窗口。
