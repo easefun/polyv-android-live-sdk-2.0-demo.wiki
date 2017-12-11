@@ -21,7 +21,7 @@
 ### 升级源码包
 * polyvLivePlayerSources2.0.6.jar -> polyvLivePlayerSources2.0.7.jar
 
-API文档请看[v2.0.7 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.7/api/index.html)
+API文档请看[v2.0.7 API](http://repo.polyv.net/android/live/sdk/2.0.7/api/index.html)
 
 ### 2017-5-27 polyv-android-live-sdk-2.0-demo v2.0.6
 ### 功能完善&bug修复
@@ -46,7 +46,7 @@ API文档请看[v2.0.7 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.7/a
 ### 升级源码包
 * polyvLivePlayerSources2.0.5.jar -> polyvLivePlayerSources2.0.6.jar
 
-API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.6/api/index.html)
+API文档请看[v2.0.6 API](http://repo.polyv.net/android/live/sdk/2.0.6/api/index.html)
 
 ### 2017-5-15 polyv-android-live-sdk-2.0-demo v2.0.5
 ### 新增功能
@@ -59,7 +59,7 @@ API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.6/a
 ### 升级源码包
 * polyvLivePlayerSources2.0.4.jar -> polyvLivePlayerSources2.0.5.jar
 
-API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.5/api/index.html)
+API文档请看[v2.0.5 API](http://repo.polyv.net/android/live/sdk/2.0.5/api/index.html)
 
 ### 2017-4-14 polyv-android-live-sdk-2.0-demo v2.0.4
 ### 功能完善&bug修复
@@ -79,7 +79,7 @@ API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.5/a
 ### 升级源码包
 * polyvLivePlayerSources2.0.3.jar -> polyvLivePlayerSources2.0.4.jar
 
-API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.4/api/index.html)
+API文档请看[v2.0.4 API](http://repo.polyv.net/android/live/sdk/2.0.4/api/index.html)
 
 ### 2017-3-13 polyv-android-live-sdk-2.0-demo v2.0.3
 ### 功能完善&bug修复
@@ -94,7 +94,7 @@ API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.4/a
 ### 升级源码包
 * polyvLivePlayerSources2.0.2.jar -> polyvLivePlayerSources2.0.3.jar
 
-API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.3/api/index.html)
+API文档请看[v2.0.3 API](http://repo.polyv.net/android/live/sdk/2.0.3/api/index.html)
 
 ### 2017-2-28 polyv-android-live-sdk-2.0-demo v2.0.2
 ### 新增接口
@@ -127,7 +127,7 @@ API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.3/a
 ### 升级源码包
 * polyvLivePlayerSources2.0.1.jar -> polyvLivePlayerSources2.0.2.jar
 
-API文档请看[v2.0.2 API](http://demo.polyv.net/polyv/android/live/sdk/2.0.2/api/index.html)
+API文档请看[v2.0.2 API](http://repo.polyv.net/android/live/sdk/2.0.2/api/index.html)
 
 
 欢迎
