@@ -1,4 +1,54 @@
 #SDK更新说明
+### 2017-12-11 polyv-android-live-sdk-2.0-demo v2.0.8
+### 新增功能
+* 播放暖场视频/图片
+* 播放回放视频(使用点播sdk的播放器)
+* 跑马灯
+* 连麦
+* 聊天室提问
+* 聊天室历史信息
+* 聊天室严禁词
+
+### 新增接口
+* 添加发送原始字符的聊天信息方法，PolyvChatManager.sendChatMessage。
+* 添加获取直播状态及类型的接口
+* 添加获取提问功能开关的接口
+* 添加获取回放列表接口
+* 添加获取播放限制接口
+* 添加获取聊天室严禁词接口
+* 添加获取聊天室信息信息接口
+* 添加获取聊天室在线列表接口
+
+### 功能完善&bug修复
+* 完善聊天室接收的事件类型
+* 竖屏下的播放器比例更改为16:9
+* 设置系统亮度改为设置当前窗口的亮度
+* 完善部分接口的文档注释
+
+### 添加&升级jar包
+* agora-rtc-sdk.jar(连麦)
+* alicloud-android-sdk-httpdns-1.1.0.jar(回放)
+* alicloud-android-utils-1.0.2.jar(回放)
+* polyvPlayer2.1.0.jar(回放,必须加入)
+* relinker-1.2.2.jar(回放)
+* utdid4all-1.1.5.3_proguard.jar(回放)
+* polyvLivePlayer2.0.7.jar->polyvLivePlayer2.0.8.jar
+* polyvWidget0.5.1.6.jar->polyvWidget1.0.2.jar
+
+### 添加&升级so库
+* libagora-rtc-sdk-jni.so(连麦)
+* libagora-crypto.so(连麦)
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+* libpolyvLiveModule.so->libpolyvModule.so
+
+### 添加&升级源码包
+* polyvPlayerSources2.1.0.jar
+* polyvLivePlayerSources2.0.7.jar -> polyvLivePlayerSources2.0.8.jar
+
+API文档请看[v2.0.8 API](http://repo.polyv.net/android/live/sdk/2.0.8/api/index.html)
+
 ### 2017-10-13 polyv-android-live-sdk-2.0-demo v2.0.7
 ### 功能完善&bug修复
 * 修复获取网络数据为空的问题。
