@@ -47,6 +47,12 @@
 * polyvPlayerSources2.1.0.jar
 * polyvLivePlayerSources2.0.7.jar -> polyvLivePlayerSources2.0.8.jar
 
+### 新增配置
+* 新增MultiDex配置
+* proguard-rules.pro中添加了混淆所需的配置
+* PolyvApplication.java中添加了回放、连麦的配置
+* AndroidManifest.xml中添加了回放、连麦所需的权限配置
+
 API文档请看[v2.0.8 API](http://repo.polyv.net/android/live/sdk/2.0.8/api/index.html)
 
 ### 2017-10-13 polyv-android-live-sdk-2.0-demo v2.0.7
