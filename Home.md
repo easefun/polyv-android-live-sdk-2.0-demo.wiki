@@ -1,4 +1,55 @@
 #SDK更新说明
+### 2017-1-16 polyv-android-live-sdk-2.0-demo v2.2.1
+### 新增功能
+* SDK包上传到JCenter。
+
+### 功能完善&bug修复
+* 修复demo中拒绝连麦所申请的权限时，提示不正确的问题。参考`PolyvOnlineListFragment`的`PermissionManager`的`setPermissionsListener`方法。
+* 修复解析聊天表情信息失败时会崩溃的问题。参考`PolyvTextImageLoader`的`displayTextImage`方法。
+
+### 新增仓库
+```Groovy
+allprojects {
+    repositories {
+        jcenter()
+        maven {url 'http://maven.aliyun.com/nexus/content/repositories/releases/'}
+        maven {url 'https://dl.bintray.com/polyv/android'}
+    }
+}
+```
+
+### 新增依赖
+```Groovy
+compile 'com.easefun.polyv:polyvLivePlayer:2.2.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.3.0'//SDK核心包
+compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'//demo中图片使用
+compile 'com.easefun.polyv:polyvGif:2.2.1'//demo中课程讨论区显示的内容里用到的包。
+```
+
+### 移除jar包
+* agora-rtc-sdk.jar
+* alicloud-android-sdk-httpdns-1.1.0.jar
+* alicloud-android-utils-1.0.2.jar
+* bugly_crash_release.jar
+* polyvLivePlayer2.x.x.jar
+* polyvPlayer2.x.x.jar
+* polyvWidget1.x.x.jar
+* relinker-1.2.2.jar
+* universal-image-loader-1.9.3-SNAPSHOT.jar
+* utdid4all-1.1.5.3_proguard.jar
+
+### 移除so库
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+* libpolyvModule.so
+
+### 升级源码包
+* polyvLivePlayerSources2.0.8.jar -> polyvLivePlayerSources2.2.1.jar
+
+__SDK中主要jar和so都由JCenter统一管理，通过依赖自动引入。__
+API文档请看[v2.2.1 API](http://repo.polyv.net/android/live/sdk/2.2.1/api/index.html)
+
 ### 2017-12-11 polyv-android-live-sdk-2.0-demo v2.0.8
 ### 新增功能
 * 播放暖场视频/图片
