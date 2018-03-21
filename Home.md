@@ -1,9 +1,11 @@
 #SDK更新说明
 ### 2018-03-21 polyv-android-live-sdk-2.0-demo v2.3.0
 ### 新增功能
+* 增加自定义参数传参，使用videoView.setViewLogParam方法
+
+### 功能完善&bug修复
 * 暂存视频播放模式更改
 * 直播暂停时显示20%透明度的覆盖层
-* 增加自定义参数传参，使用videoView.setViewLogParam
 * 黑屏效果优化
 
 ### 更新依赖
