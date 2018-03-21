@@ -6,7 +6,7 @@
 
 ### 功能完善&bug修复
 * 暂存视频播放模式更改，参考PolyvPbPlayerActivity/PolyvPPTPbPlayerActivity.addPlaybackParam方法
-* 直播暂停后开始黑屏效果优化
+* 直播暂停后再次开始的黑屏效果优化
 
 ### 更新依赖
 compile 'com.easefun.polyv:polyvLivePlayer:2.3.0'//SDK核心包
