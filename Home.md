@@ -1,4 +1,16 @@
 #SDK更新说明
+### 2018-03-21 polyv-android-live-sdk-2.0-demo v2.3.0
+### 新增功能
+* 暂存视频播放模式更改
+* 直播暂停时显示20%透明度的覆盖层
+* 增加自定义参数传参
+* 黑屏效果优化
+
+### 更新依赖
+compile 'com.easefun.polyv:polyvLivePlayer:2.3.0'//SDK核心包
+
+API文档请看[v2.3.0 API](http://repo.polyv.net/android/live/sdk/2.3.0/api/index.html)
+
 ### 2017-1-16 polyv-android-live-sdk-2.0-demo v2.2.1
 ### 新增功能
 * SDK包上传到JCenter。
