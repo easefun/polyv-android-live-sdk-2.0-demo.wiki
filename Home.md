@@ -4,7 +4,7 @@
 * 增加自定义参数传参，使用videoView.setViewLogParam方法
 
 ### 功能完善&bug修复
-* 暂存视频播放模式更改
+* 暂存视频播放模式更改，参考PolyvPbPlayerActivity/PolyvPPTPbPlayerActivity.addPlaybackParam方法
 * 直播暂停时显示20%透明度的覆盖层
 * 黑屏效果优化
 
