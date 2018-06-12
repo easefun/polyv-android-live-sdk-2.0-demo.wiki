@@ -1,4 +1,13 @@
 #SDK更新说明
+### 2018-06-12 polyv-android-live-sdk-2.0-demo v2.3.1
+### 新增功能
+* 聊天室添加接收自定义信息
+
+### 更新依赖
+compile 'com.easefun.polyv:polyvLivePlayer:2.3.1'//SDK核心包
+
+API文档请看[v2.3.1 API](http://repo.polyv.net/android/live/sdk/2.3.1/api/index.html)
+
 ### 2018-03-21 polyv-android-live-sdk-2.0-demo v2.3.0
 ### 新增功能
 * 增加自定义参数传参，使用videoView.setViewLogParam方法
