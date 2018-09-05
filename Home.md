@@ -1,4 +1,23 @@
 #SDK更新说明
+
+### 2018-09-05 polyv-android-live-sdk-2.0-demo v2.5.0
+
+### 新增功能
+
+- SDK增加自定义TAB功能 
+- 观看直播后，后台日志记录终端为unknown 
+- 增加多码率功能 
+
+### 更新依赖
+
+compile 'com.easefun.polyv:polyvLivePlayer:2.5.0'//SDK核心包
+
+compile 'com.easefun.polyv:polyvPlayerABI:1.6.0'//SDK核心包
+
+API文档请看[v2.5.0 API](http://repo.polyv.net/android/live/sdk/2.5.0/api/index.html)
+
+
+
 ### 2018-06-12 polyv-android-live-sdk-2.0-demo v2.3.1
 ### 新增功能
 * 聊天室添加接收自定义信息
