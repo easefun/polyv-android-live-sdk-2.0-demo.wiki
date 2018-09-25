@@ -4,10 +4,10 @@
 
 ### 新增功能&bug修复
 
+- 添加获取聊天室在线人数接口`PolyvChatManager.getOnlineCount()`
 - 添加聊天室用户被踢会退出当前频道的观看页
 - 添加聊天室的点赞功能
 - 添加区分聊天室公告与管理员的最后一次发言
-- 添加获取聊天室在线人数接口`PolyvChatManager.getOnlineCount()`
 - 修复连麦成功没有收到回调的问题
 
 ### 更新依赖
