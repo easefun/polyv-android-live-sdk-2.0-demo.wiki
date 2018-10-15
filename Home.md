@@ -2,6 +2,18 @@
 
 ### 2018-09-25 polyv-android-live-sdk-2.0-demo v2.5.1
 
+### 新增功能
+
+- 添加显示聊天室用户的头衔功能
+
+### 更新依赖
+
+compile 'com.easefun.polyv:polyvLivePlayer:2.5.2'//SDK核心包
+
+API文档请看[v2.5.2 API](http://repo.polyv.net/android/live/sdk/2.5.2/api/index.html)
+
+### 2018-09-25 polyv-android-live-sdk-2.0-demo v2.5.1
+
 ### 新增功能&bug修复
 
 - 添加获取聊天室在线人数接口`PolyvChatManager.getOnlineCount()`
