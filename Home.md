@@ -1,6 +1,6 @@
 #SDK更新说明
 
-### 2018-09-25 polyv-android-live-sdk-2.0-demo v2.5.1
+### 2018-10-15 polyv-android-live-sdk-2.0-demo v2.5.2
 
 ### 新增功能
 
