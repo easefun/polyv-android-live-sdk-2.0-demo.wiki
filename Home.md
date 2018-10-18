@@ -6,7 +6,7 @@
 
 - 添加设置聊天室登录用户的头衔功能`PolyvChatManager.login()`
 
-### 新增功能&bug修复
+### 功能完善&bug修复
 
 - 修复播放器由于MediaController为null发生崩溃的问题
 - 修复ppt直播的ppt画笔数据可能会显示不正确的问题
