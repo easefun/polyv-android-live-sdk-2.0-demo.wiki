@@ -1,5 +1,22 @@
 #SDK更新说明
 
+### 2018-10-18 polyv-android-live-sdk-2.0-demo v2.5.3
+
+### 新增功能
+
+- 添加设置聊天室登录用户的头衔功能
+
+### 新增功能&bug修复
+
+- 修复播放器由于MediaController为null发生崩溃的问题
+- 修复ppt直播的ppt画笔数据可能会显示不正确的问题
+
+### 更新依赖
+
+compile 'com.easefun.polyv:polyvLivePlayer:2.5.3'//SDK核心包
+
+API文档请看[v2.5.3 API](http://repo.polyv.net/android/live/sdk/2.5.3/api/index.html)
+
 ### 2018-10-15 polyv-android-live-sdk-2.0-demo v2.5.2
 
 ### 新增功能
