@@ -1,5 +1,19 @@
 #SDK更新说明
 
+### 2018-12-06 polyv-android-live-sdk-2.0-demo v2.5.4
+
+### 功能完善&bug修复
+
+- 修复点赞动画在横屏下出现会崩溃的问题
+- 优化聊天室的重连逻辑
+
+### 更新依赖
+
+compile 'com.easefun.polyv:polyvLivePlayer:2.5.4'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
+
+API文档请看[v2.5.4 API](http://repo.polyv.net/android/live/sdk/2.5.4/api/index.html)
+
 ### 2018-10-18 polyv-android-live-sdk-2.0-demo v2.5.3
 
 ### 新增功能
