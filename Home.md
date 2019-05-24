@@ -1,5 +1,27 @@
 #SDK更新说明
 
+### 2019-05-24 polyv-android-live-sdk-2.0-demo v2.5.5
+
+### 功能完善&bug修复
+
+- 修复x86架构机型连麦报错的问题
+- 修复回放播放类型不正确的问题
+- 弹幕库版本升级
+
+### 必要修改
+该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么点播sdk的弹幕渲染控件也需要改为DanmakuView。
+
+### 更新依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvLivePlayer:2.5.4'//SDK核心包
+compile 'com.easefun.polyv:polyvLivePlayer:2.5.5'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.8.0'//SDK核心包
+jniLibs目录下的libagora-rtc-sdk-jni.so需要覆盖更新
+```
+
+API文档请看[v2.5.5 API](http://repo.polyv.net/android/live/sdk/2.5.5/api/index.html)
+
 ### 2018-12-14 polyv-android-live-sdk-2.0-demo v2.5.4
 
 ### 功能完善&bug修复
