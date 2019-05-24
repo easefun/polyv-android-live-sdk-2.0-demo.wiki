@@ -17,8 +17,8 @@
 compile 'com.easefun.polyv:polyvLivePlayer:2.5.5'//SDK核心包
 //compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
 compile 'com.easefun.polyv:polyvPlayerABI:1.8.0'//SDK核心包
-
-####jniLibs目录下的libagora-rtc-sdk-jni.so需要覆盖更新
+//jniLibs/libagora-rtc-sdk-jni.so
+jniLibs目录下的libagora-rtc-sdk-jni.so需要覆盖更新
 ```
 
 API文档请看[v2.5.5 API](http://repo.polyv.net/android/live/sdk/2.5.5/api/index.html)
