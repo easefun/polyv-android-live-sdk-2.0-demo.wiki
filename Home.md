@@ -1,4 +1,4 @@
-#SDK更新说明
+# SDK更新说明
 ### 2019-06-10 polyv-android-live-sdk-2.0-demo v2.6.0
 ### 设置学员唯一标识
 __请调用[PolyvLiveSDKClient.setViewerInfo(PolyvLiveViewerInfo viewerInfo)](http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#setViewerInfo-com.easefun.polyvsdk.live.po.PolyvLiveViewerInfo-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-live-sdk-2.0-demo/wiki/7.设置学员唯一标识的意义)__。
