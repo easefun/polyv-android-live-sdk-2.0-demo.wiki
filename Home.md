@@ -1,9 +1,37 @@
 #SDK更新说明
+### 2019-06-10 polyv-android-live-sdk-2.0-demo v2.6.0
+### 设置学员唯一标识
+__请调用[PolyvLiveSDKClient.setViewerInfo(PolyvLiveViewerInfo viewerInfo)](http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#setViewerInfo-com.easefun.polyvsdk.live.po.PolyvLiveViewerInfo-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-live-sdk-2.0-demo/wiki/7.设置学员唯一标识的意义)__。
 
-### 2019-05-24 polyv-android-live-sdk-2.0-demo v2.5.5
+### 新增接口
+* 新增初始化接口。[PolyvLiveSDKClient.initSetting(android.content.Context context, java.lang.String appId, java.lang.String appSecret)](
+http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#initSetting-android.content.Context-java.lang.String-java.lang.String-)方法。
+* 新增设置学员唯一标识接口。[PolyvLiveSDKClient.setViewerInfo(PolyvLiveViewerInfo viewerInfo)](http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#setViewerInfo-com.easefun.polyvsdk.live.po.PolyvLiveViewerInfo-)方法。
+* 新增错误类型，[APP_ID_EMPTY](http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/video/PolyvLivePlayErrorReason.ErrorType.html#APP_ID_EMPTY)、[APP_SECRET_EMPTY](http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/video/PolyvLivePlayErrorReason.ErrorType.html#APP_SECRET_EMPTY)。见`PolyvLiveErrorMessageUtils`。
 
 ### 功能完善&bug修复
+* 播放视频增加HTTPDNS功能。提升播放体验。
+* 优化日志上报机制。提升SDK排查错误能力。
+* 优化了视频播放失败的错误交互逻辑。为了提升用户体验，见`PolyvPlayerPlayErrorView`，demo中的观看类型是直播助手直播。
 
+### 必要修改
+* [PolyvLiveSDKClient.initSetting(android.content.Context context, java.lang.String appId, java.lang.String appSecret)](
+http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#initSetting-android.content.Context-java.lang.String-java.lang.String-)方法必须设置才能正常使用SDK。
+* [2.5.5](https://github.com/easefun/polyv-android-live-sdk-2.0-demo/releases/tag/v2.5.5)版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播SDK和直播SDK同时集成，那么点播sdk的弹幕渲染控件也需要改为DanmakuView。
+
+### 更新依赖
+直播SDK中依赖了[点播SDK v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)，如果项目中同时集成了点播SDK，点播SDK必须要升级到[v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)版本。
+```Groovy
+//compile 'com.easefun.polyv:polyvLivePlayer:2.5.5'//SDK核心包
+compile 'com.easefun.polyv:polyvLivePlayer:2.6.0'//SDK核心包
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.6.0 API](http://repo.polyv.net/android/live/sdk/2.6.0/api/index.html)
+
+### 2019-05-24 polyv-android-live-sdk-2.0-demo v2.5.5
+### 功能完善&bug修复
 - 修复x86架构机型连麦报错的问题
 - 修复回放播放类型不正确的问题
 - 弹幕库版本升级
