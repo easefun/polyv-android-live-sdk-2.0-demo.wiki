@@ -20,7 +20,7 @@ http://repo.polyv.net/android/live/sdk/2.6.0/api/com/easefun/polyvsdk/live/Polyv
 * [2.5.5](https://github.com/easefun/polyv-android-live-sdk-2.0-demo/releases/tag/v2.5.5)版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播SDK和直播SDK同时集成，那么点播sdk的弹幕渲染控件也需要改为DanmakuView。
 
 ### 更新依赖
-直播SDK中依赖了[点播SDK v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)，如果项目中同时集成了点播SDK，点播SDK必须要升级到[v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)版本。
+直播SDK中依赖了[点播SDK v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)，如果项目中同时集成了点播SDK，点播SDK必须要升级到[v2.8.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.2)或以上版本。
 ```Groovy
 //compile 'com.easefun.polyv:polyvLivePlayer:2.5.5'//SDK核心包
 compile 'com.easefun.polyv:polyvLivePlayer:2.6.0'//SDK核心包
