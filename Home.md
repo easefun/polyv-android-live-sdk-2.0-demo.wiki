@@ -8,7 +8,7 @@ __请调用[PolyvLiveSDKClient.setViewerInfo(PolyvLiveViewerInfo viewerInfo)](ht
 
 ### 必要修改
 * [PolyvLiveSDKClient.initSetting(android.content.Context context, java.lang.String appId, java.lang.String appSecret)](
-http://repo.polyv.net/android/live/sdk/2.7.1/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#initSetting-android.content.Context-java.lang.String-java.lang.String-)方法必须设置才能正常使用SDK。
+http://repo.polyv.net/android/live/sdk/2.8.0/api/com/easefun/polyvsdk/live/PolyvLiveSDKClient.html#initSetting-android.content.Context-java.lang.String-java.lang.String-)方法必须设置才能正常使用SDK。
 * [2.5.5](https://github.com/easefun/polyv-android-live-sdk-2.0-demo/releases/tag/v2.5.5)版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播SDK和直播SDK同时集成，那么点播sdk的弹幕渲染控件也需要改为DanmakuView。
 
 ### 更新依赖
